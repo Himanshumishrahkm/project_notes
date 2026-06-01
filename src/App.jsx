@@ -8,7 +8,7 @@ const App = () => {
     <div className='p-3 flex lg:flex-row flex-col gap-4 items-center' >
       <Section1 value={setNote}/>
 
-      <Section2 value={note}/>
+      <Section2 value={note} setNote = {setNote}/>
     </div>
   )
 }
